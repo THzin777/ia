@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Pets Spa | Banho e Tosa Premium</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="hero">
+        <nav class="navbar">
+            <h1 class="logo">🐾 Royal Pets Spa</h1>
+
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#agendamento">Agendar</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>O cuidado que o seu pet merece.</h2>
+
+                <p>
+                    Banho e tosa premium com profissionais especializados,
+                    ambiente climatizado e atendimento personalizado para
+                    proporcionar conforto, segurança e bem-estar.
+                </p>
+
+                <a href="#agendamento" class="btn-neon">
+                    Agendar Agora
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=800"
+                    alt="Pet feliz">
+            </div>
+        </div>
+    </header>
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+
+        <h2>Por que escolher a Royal Pets Spa?</h2>
+
+        <div class="sobre-grid">
+
+            <div class="sobre-card">
+                <span>💎</span>
+                <h3>Atendimento Premium</h3>
+
+                <p>
+                    Experiência diferenciada para pets e tutores.
+                </p>
+            </div>
+
+            <div class="sobre-card">
+                <span>🛡️</span>
+                <h3>Segurança Total</h3>
+
+                <p>
+                    Equipe treinada e protocolos rigorosos.
+                </p>
+            </div>
+
+            <div class="sobre-card">
+                <span>❤️</span>
+                <h3>Amor pelos Animais</h3>
+
+                <p>
+                    Cuidado humanizado em cada atendimento.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="servicos" id="servicos">
+
+        <h2>Nossos Serviços</h2>
+
+        <div class="cards-servicos">
+
+            <!-- Mais vendido -->
+            <div class="card destaque">
+
+                <span class="badge">
+                    MAIS VENDIDO
+                </span>
+
+                <h3>Banho Premium</h3>
+
+                <p>
+                    Higienização completa com produtos premium.
+                </p>
+
+                <div class="tempo">
+                    ⏰ Tempo estimado: 1h30
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Tosa Higiênica</h3>
+
+                <p>
+                    Conforto e higiene para o seu pet.
+                </p>
+
+                <div class="tempo">
+                    ⏰ Tempo estimado: 1h
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Hidratação Especial</h3>
+
+                <p>
+                    Pelagem mais saudável e brilhante.
+                </p>
+
+                <div class="tempo">
+                    ⏰ Tempo estimado: 45 min
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Corte de Unhas</h3>
+
+                <p>
+                    Procedimento rápido e seguro.
+                </p>
+
+                <div class="tempo">
+                    ⏰ Tempo estimado: 20 min
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="depoimentos" id="depoimentos">
+
+        <h2>O que nossos clientes dizem</h2>
+
+        <div class="depoimentos-grid">
+
+            <div class="depoimento">
+
+                <p>
+                    "Meu cachorro voltou feliz e cheiroso.
+                    Atendimento impecável!"
+                </p>
+
+                <strong>— Juliana M.</strong>
+
+            </div>
+
+            <div class="depoimento">
+
+                <p>
+                    "Melhor pet shop da cidade. Recomendo!"
+                </p>
+
+                <strong>— Carlos R.</strong>
+
+            </div>
+
+            <div class="depoimento">
+
+                <p>
+                    "Equipe extremamente cuidadosa."
+                </p>
+
+                <strong>— Fernanda S.</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AGENDAMENTO -->
+    <section class="agendamento" id="agendamento">
+
+        <h2>Agende o horário do seu pet</h2>
+
+        <form id="formAgendamento">
+
+            <input
+                type="text"
+                placeholder="Nome do tutor"
+                required>
+
+            <input
+                type="text"
+                placeholder="Nome do pet"
+                required>
+
+            <input
+                type="tel"
+                id="telefone"
+                placeholder="Telefone"
+                required>
+
+            <input
+                type="date"
+                id="data"
+                required>
+
+            <select required>
+
+                <option value="">
+                    Selecione um serviço
+                </option>
+
+                <option>
+                    Banho Premium
+                </option>
+
+                <option>
+                    Tosa Higiênica
+                </option>
+
+                <option>
+                    Hidratação Especial
+                </option>
+
+                <option>
+                    Corte de Unhas
+                </option>
+
+            </select>
+
+            <button type="submit" class="btn-neon">
+                Solicitar Agendamento
+            </button>
+
+        </form>
+
+    </section>
+
+  
+    <footer>
+
+        <p>
+            © 2026 Royal Pets Spa • Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
